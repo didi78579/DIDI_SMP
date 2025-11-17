@@ -1,0 +1,15 @@
+# 상점에서 서버에 판매할 수 있는 아이템 목록
+# 형식:
+# <ITEM_MATERIAL_NAME>:
+#   sell-amount: <판매에 필요한 아이템 개수>
+#   reward-amount: <보상으로 받을 다이아몬드 개수>
+sales:
+  CARROT:
+    sell-amount: 16
+    reward-amount: 1
+  DRIED_KELP:
+    sell-amount: 16
+    reward-amount: 1
+  PUMPKIN:
+    sell-amount: 16
+    reward-amount: 1

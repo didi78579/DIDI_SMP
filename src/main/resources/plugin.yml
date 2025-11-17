@@ -1,0 +1,4 @@
+name: DIDI_SMP
+version: '1.0-SNAPSHOT'
+main: cjs.DIDI_SMP.DIDI_SMP
+api-version: '1.21'
